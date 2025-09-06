@@ -1,0 +1,38 @@
+<!DOCType html>
+<html>
+<head>
+<title>AdministratorOption</title>
+<link href="style7.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="list">
+<h3>Fees Records</h3>
+<div class="form">
+<form action="FeeServlet" method="post">
+<input type="number" name="Student Id" 
+ placeholder="Student Id" required="required"/><br>
+ 
+ <input type="text" name="Total Fee"
+ placeholder="Total Fee" required="required"/><br>
+ 
+ <input type="date" name="Fee Paid On" type="date" data-date-inline-picker="true"
+ placeholder="Fee Paid On" required="required"/><br>
+ 
+ <input type="text" name="RFee" 
+ placeholder="Recevied Fee" required="required"/><br>
+ 
+ <label> Payment Process</label><select name="pay">
+   <option value="Cash">Cash</option>
+   <option value="Debit Card">Debit Card </option>
+  
+    </select><br><br>
+ 
+ <input type="text" name="Balance Fee"
+ placeholder="Balance Fee" required="required"/><br>
+ 
+ <p class="message"><button>Saved</button> <br><br><button id="c">Reset</button></p>
+</form> 
+</div>
+</div>
+</body>
+</html>

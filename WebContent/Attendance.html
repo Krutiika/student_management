@@ -1,0 +1,40 @@
+<!DOCType html>
+<html>
+<head>
+<title>AdministratorOption</title>
+<link href="style7.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="timeFormat.jsp"></script>
+
+</head>
+<body>
+<div class="list">
+<h3>Attendance Records</h3>
+<div class="form">
+<form action="A_Servlet" method="post">
+<input type="number" name="Student Id"
+ placeholder="Student Id" required="required"/><br>
+ 
+ <input type="text" name="Name" 
+ placeholder="Name" required="required"/><br>
+ 
+ <input type="date" name="date" type="date" data-date-inline-picker="true"
+ placeholder="Date" required="required"/><br>
+
+  <label>Batch :</label>
+  <select name="batch" id="ph">
+   <option value="8:00am-10:00am"/>
+   <option value="10:00am-12:pm"/>
+    <option value="12:00pm-2:00pm"/>
+   <option value="2:00pm-4:00pm"/>
+    <option value="4:00pm-6:00pm"/>
+   <option value="6:00pm-9:00pm"/>
+  
+    </select><br><br>
+ 
+ <p class="message"><button>Saved</button> <br><br><button id="c">Reset</button
+ ></p>
+</form> 
+</div>
+</div>
+</body>
+</html>

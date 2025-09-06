@@ -1,0 +1,62 @@
+<!DOCType html>
+<html>
+<head>
+<title>Registration</title>
+<meta charset="ISO-8859-1">
+<link href="style4.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<h6>Student Information System </h6>
+<div class="formpage">
+<h2>Student Registration</h2>
+<form id="registration" action="StudentServlet" method="post">
+    <input type="text" name="uname" 
+    placeholder="UserName" id="button" REQUIRED="REQUIRED"/><br><br>
+    
+	
+    <input type="email" name="email"  
+    placeholder="Email_Id" id="button" REQUIRED="REQUIRED" PATTERN="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,3}$"><br><br>
+    
+    <input type="password" name="password" 
+    placeholder="Password" id="button" REQUIRED="REQUIRED" /><br><br>
+    
+    <input type="number" name="Student Id" 
+    placeholder="Student Id" id="button" REQUIRED="REQUIRED" /><br><br>
+    
+	<label>BIRTHDATE</label>
+	<input type="date" name="bday" id="b" type="date" data-date-inline-picker="true"
+    placeholder="Birthdate" REQUIRED="REQUIRED"/><br><br>
+    
+    
+	<select id="ph"><option>+91</option><option>+92</option>
+	<option>+93</option><option>+94</option></select>
+	
+	<input type="phone" name="num" id="phone"
+    placeholder="Mobile Number" REQUIRED="REQUIRED" PATTERN="[0-9]{10}"><br><br>
+    
+	
+	<input type="radio" name="gender" id="gen" />&nbsp;&nbsp;&nbsp;&nbsp;<span id="but"><label>MALE</label></span>
+	&nbsp;&nbsp;&nbsp;&nbsp;<input type="radio" name="gender" id="gen"><span id="but"><label>FEMALE</label></span><br><br>
+	
+  <label> COURSE NAME </label><select>
+  <option value="COURSE">COURSE</option>
+   <option value="WEB TECHNOLOGY">WEB TECHNOLOGY</option>
+   <option value="JAVA">JAVA</option>
+   <option value="ADO.NET">ADO.NET</option>
+   <option value="PYTHON">PYTHON</option>
+   <option value="ANDROID">ANDROID</option></select><br><br>
+	<input type="text" name="address" 
+    placeholder="Address" ><br><br>	
+	<label>DURATIONS</label><select><option>months</option><option>2 months</option><option>6 months</option>
+	<option>12 months</option></select><br><br>
+	
+	<input type="number" name="fnum" 
+    placeholder="Total fees" REQUIRED="REQUIRED" />
+    <br><br>
+    
+	<pre>                <a href="#"><button id="b2" onclick="alert('Data Saved Successfully!')" value="Add">Add</button></a>              <a href="#"><button id="b3">Reset</button></a>
+	</pre>
+</form>
+</div>
+</body>
+</html>

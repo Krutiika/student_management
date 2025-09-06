@@ -1,0 +1,26 @@
+<!DOCType html>
+<html>
+<head>
+<title>Contact-Form</title>
+<link href="style2.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="contact-title">
+<h1><center>Contact with Students</center> </h1>
+<h2> <center></center> </h2>
+</div>
+<div class="contact-form">
+<form id="contact-form" action="ContactServlet" method="post">
+<input type="email" name="email" 
+class="form-control" placeholder="To" required><br>
+<input type="text" name="sub" 
+class="form-control" placeholder="Subject" required><br>
+<textarea name="message"class="form-control"
+ placeholder="Message" rows="6" required> </textarea><br>
+ <button  
+ class="form-control submit" >Send Message</button>
+
+</form>
+</div>
+</body>
+</html>

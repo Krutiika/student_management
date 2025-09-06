@@ -1,0 +1,141 @@
+*
+{
+	margin:0;
+	padding:0;
+	
+}
+body
+{
+	background-color:skyblue;
+	background-size:100%;
+	
+}
+.list h3
+{
+	
+	font-size:40px;
+	border-bottom:6px solid;
+	margin-bottom:20px;
+	padding:10px 0;overflow:hidden;
+	white-space:nowrap;
+	margin:0 auto;
+	animation: 
+    typing 2.5s;
+	padding-right:190px;
+	padding-top:100px;
+	
+	
+}
+@keyframes typing
+{
+	from { width: 0 }
+  to { width: 50% }
+}
+.list
+{
+	width:480px;
+	top:10%;
+	left:50%;
+	position:absolute;
+	color:#242524;
+	transform:translate(-50%,-50%);
+	
+	
+}
+.form
+{
+	position:absolute;
+	z-index:1;
+	right:25%;
+	width:60%;
+	margin: 0 auto 100px;
+	padding:10px 20px;
+	padding-top: 17px;
+	padding-left:360px;
+	text-align:centre;
+}
+.form input
+{
+	font-family:serif;
+	outline:1;
+	background:#f2f2f2;
+	width:100%;
+	border:0;
+	margin:0 0 15px;
+	padding:15px;
+	box-sizing:border-box;
+	font-size:15px;
+}
+.form button
+{
+	font-family:serif;
+	text-transform:uppercase;
+	outline:0;
+	background:darkcyan;
+	width:100%;
+	border:0;
+	padding:15px;
+	color:black;
+	font-size:14px;
+	cursor:pointer;
+}
+#c 
+{
+	font-family:serif;
+	text-transform:uppercase;
+	outline:0;
+	background:darkgray;
+	width:100%;
+	border:0;
+	padding:15px;
+	color:black;
+	font-size:14px;
+	cursor:pointer;
+}
+.form button:hover,.form button:active
+{
+	background:cornflowerblue;
+}
+.form .message
+{
+	margin:15px 0 0;
+	color:darkcyan;
+	font-size:20px;
+	font-weight:bold;
+}
+.form .message a
+{
+	color:darkcyan;
+	text-decoration:none;
+	font-weight:bold; 
+}
+
+.form form
+{
+	width:100%;
+	overflow:hidden;
+	font-size:20px;
+	padding:8px 0;
+	margin:8px 0;
+	border-bottom:1px solid;
+}
+select#ph
+{
+	padding:15px 50px;
+	font-color:black;
+	
+}
+option {
+    font-weight: normal;
+    display: block;
+    white-space: pre;
+    min-height: 1.2em;
+    }
+select {
+    
+    color: black;
+    cursor: pointer;
+    border-width: 1px;
+    border-style:2px solid;
+    
+}

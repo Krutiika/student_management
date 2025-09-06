@@ -1,0 +1,47 @@
+<!DOCType html>
+<html>
+<head>
+<title>Login</title>
+<meta charset="ISO-8859-1">
+<link href="style1.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<h6>Student Information System </h6>
+  <div class="login-page">
+   <h2>Student Login</h2>
+   <div class="form">
+   <form class="register-form" >
+    <input type="text" name="uname" 
+    placeholder="UserName" required="required"/><br><br>
+    
+    <input type="email" name="email"  
+    placeholder="Registered Email_Id" required="required"/><br><br>
+
+    <button>Reset Password</button><br>
+ <p class="message"><a href="home.html">Cancel</a> </p>
+</form><br>
+   <form class="login-form" action="LoginServ" method="post">
+     <input type="text" name="username" 
+     placeholder="UserName"/><br><br>
+     <input type="password" name="pass" 
+     placeholder="Password"/><br><br>
+     <button>Login</button>
+<p class="message"><a href="#">Reset-Password</a> </p>
+</form>
+</div>
+</div>
+</div>
+   <script src='http://code.jquery.com/jquery-3.2.1.min.js'>
+
+   </script>
+
+   <script>
+$('.message a').click(function(){
+$('form').animate({height:"toggle",opacity:"toogle"},"slow");
+
+});
+
+    </script>
+	
+</body>
+</html>

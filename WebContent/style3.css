@@ -1,0 +1,45 @@
+*{
+	margin:0;
+	padding:0;
+}
+h6
+{
+	font-style:italic;
+	color:white;
+	width:100%;
+	line-height:75px;
+	float:left;
+	background:sienna;
+    padding:3px 6px;
+	font-family:serif;
+	padding-left:60px;
+	font-weight:bold;
+	color:white;
+	font-size:40px;
+}
+h3
+{
+	float:left;
+	font-size:40px;
+	border-bottom:6px solid;
+	margin-bottom:20px;
+	padding:10px 0;overflow:hidden;
+	white-space:nowrap;
+	margin:0 auto;
+	animation:typing 0.5s steps(10);
+}
+@keyframes typing
+{
+	from { width: 0 }
+  to { width: 40% }
+}
+.content p
+{
+
+	font-size:20px;
+	margin-top:40px;
+	font-family:serif;
+	
+	
+}
+

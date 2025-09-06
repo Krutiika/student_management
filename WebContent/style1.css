@@ -1,0 +1,157 @@
+*
+{
+	margin:0;
+	padding:0;
+	
+}
+
+body
+{
+	background-color:#ffff80;
+	background-size:100%;
+  background-size:cover;}
+h6
+{
+	font-style:italic;
+	color:white;
+	width:100%;
+	line-height:75px;
+	float:left;
+	background:steelblue;
+    padding:3px 6px;
+	font-family:serif;
+	padding-left:60px;
+	font-weight:bold;
+	color:white;
+	font-size:40px;
+	
+}
+hr
+{
+	padding:2px 5px;
+}
+
+.login-page h2
+{
+	
+	font-size:40px;
+	border-bottom:6px solid;
+	margin-bottom:20px;
+	padding:10px 0;overflow:hidden;
+	white-space:nowrap;
+	margin:0 auto;
+	animation: 
+    typing 2.5s;
+	padding-right:290px;
+	
+	
+}
+@keyframes typing
+{
+	from { width: 0 }
+  to { width: 50% }
+}
+.login-page
+{
+	width:480px;
+	top:70%;
+	left:50%;
+	position:absolute;
+	color:#242524;
+	transform:translate(-50%,-50%);
+	
+	
+}
+.form
+{
+	position:relative;
+	z-index:1;
+	right:50%;
+	width:60%;
+	margin: 0 auto 100px;
+	padding:35px;
+	padding-top: 17px;
+	padding-left:320px;
+	text-align:centre;
+}
+.form input
+{
+	font-family:serif;
+	outline:1;
+	background:#f2f2f2;
+	width:100%;
+	border:0;
+	margin:0 0 15px;
+	padding:15px;
+	box-sizing:border-box;
+	font-size:15px;
+}
+.form button
+{
+	font-family:serif;
+	text-transform:uppercase;
+	outline:0;
+	background:#129941  ;
+	width:100%;
+	border:0;
+	padding:15px;
+	color:#FFFFFF;
+	font-size:14px;
+	cursor:pointer;
+}
+.form button:hover,.form button:active
+{
+	background:#41F104;
+}
+.form .message
+{
+	margin:15px 0 0;
+	color:darkred;
+	font-size:24px;
+}
+.form .message a
+{
+	color:darkred;
+	text-decoration:none;
+}
+.form .register-form{
+	display:none;
+}
+.form form
+{
+	width:100%;
+	overflow:hidden;
+	font-size:20px;
+	padding:8px 0;
+	margin:8px 0;
+	border-bottom:1px solid;
+	
+}
+
+.log img
+{
+	
+	
+	width:100%;
+	height:100vh;
+	opacity:0.5;
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,280 @@
+*
+{
+    margin:0;
+	padding:0;
+	
+}
+body
+{
+background-image:url('123456.gif');
+  
+  background-size:cover;
+	width:100%;
+	height:100%;
+  
+  }
+h6
+{
+	font-style:italic;
+	color:white;
+	width:100%;
+	line-height:75px;
+	float:left;
+	background:teal;
+    padding:3px 6px;
+	font-family:serif;
+	padding-left:60px;
+	font-weight:bold;
+	font-size:40px;
+	
+}
+hr
+{
+	padding:2px 5px;
+}
+.formpage h2
+{
+	float:left;
+	font-size:45px;
+	border-bottom:6px solid;
+    margin-bottom:40px;
+	padding:10px 0;overflow:hidden;
+	white-space:nowrap;
+	margin:0 auto;
+	animation:typing 1.5s;
+	font-family:serif;
+	color:chocolate;
+	padding-top: 100px;
+}
+@keyframes typing
+{
+	from { width: 0 }
+  to { width: 30% }
+}
+
+#registration
+{
+	
+	
+	width:30%;
+	padding:250px 300px;
+	border-radius:2px;
+	padding-top: 280px;
+    padding-right: 200px;
+    padding-bottom: 100px;
+    padding-left: 40px;
+}
+#registration input
+{
+	font-family:serif;
+	outline:3;
+	background:lightgrey;
+	width:100%;
+	border:2px;
+	margin:0 0 5px;
+	padding:12px;
+	box-sizing:border-box;
+	font-size:15px;
+	
+	
+}
+label
+{
+	font-size:18px;
+	color:#800000;
+	font-weight:bold;
+}
+
+#button
+{
+	padding:10px;
+	border-radius:5px;
+	width:250px;
+	outline:0px;
+	color:black;
+}
+#ph
+{
+	padding:10px;
+	border-radius:5px;
+	width:140px;
+	background:darkskyblue;
+}
+#phone
+{
+	padding:10px;
+	border-radius:5px;
+	width:250px;
+	outline:0px;
+}
+input#gen
+{
+	padding:10px;
+	border-radius:5px;
+	width:10px;
+	outline:0px;
+}
+span #but{
+	padding:10px;
+	border-radius:5px;
+	width:50px;
+	outline:0px;
+}
+button#b1
+{
+	font-family:serif;
+	
+	outline:2;
+	background:azure;
+	width:100%;
+	border:0;
+	padding:10px;
+	color:black;
+	font-size:14px;
+	cursor:pointer;
+	
+}
+button#b2
+{
+	font-family:serif;
+	
+	outline:0;
+	background:springgreen;
+	width:100%;
+	border:0;
+	padding:10px 20px;
+	color:#FFFFFF;
+	font-size:14px;
+	cursor:pointer;
+}
+button#b3
+{
+	font-family:serif;
+	
+	outline:0;
+	background:slategrey;
+	width:100%;
+	border:0;
+	padding:10px 15px;
+	color:#FFFFFF;
+	font-size:14px;
+	cursor:pointer;
+}
+a
+{
+	position:absolute;
+	transform:translate(-50%,-50%);
+	cursor:pointer;
+	
+}
+a:hover
+{
+	color:pink;
+}
+p.message{
+	
+	color:darkred;
+	font-size:24px;
+}
+p.message a
+{
+	width:200px;
+	margin:30px 20px;
+	left:30%;
+	color:darkred;
+	text-decoration:none;
+	font-weight:bold;
+}
+	
+	
+	
+input#b
+{
+	padding:5px;
+	border-radius:5px;
+	width:200px;
+	outline:0px;
+	
+}	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
